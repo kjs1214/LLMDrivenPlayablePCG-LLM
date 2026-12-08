@@ -1,0 +1,37 @@
+{
+  "pool": 2500,
+  "accepted": 2016,
+  "accept_rate": 0.806,
+  "clean": 1558,
+  "fixed": 458,
+  "rejected": 484,
+  "edit_examples": 473,
+  "full_examples": 1892,
+  "full_edit_examples": 438,
+  "full_with_branch": 720,
+  "n_samples": 2,
+  "n_samples_focus": 4,
+  "focus": [
+    "pacing",
+    "shape",
+    "size"
+  ],
+  "focus_items": 2461,
+  "rejected_items": 1420,
+  "dpo_pairs": 936,
+  "reject_reasons": {
+    "size": 595,
+    "pacing": 565,
+    "shape": 531,
+    "danger": 270,
+    "tree": 173,
+    "width": 140,
+    "count": 104,
+    "rule": 93,
+    "rock": 89,
+    "grass": 71,
+    "branch": 63,
+    "branch_place": 56,
+    "theme": 39
+  }
+}

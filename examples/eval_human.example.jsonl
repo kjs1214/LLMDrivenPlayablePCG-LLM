@@ -1,0 +1,3 @@
+{"id": "human-001", "dialogue": {"npc": "다음 구역은 어떤 곳일 것 같아?", "player": "눈 덮인 좁은 길이 구불구불 이어지고, 끝에 큰 싸움 한 번 있을 듯"}}
+{"id": "human-002", "dialogue": [{"speaker": "npc", "text": "이 앞에는 뭐가 있을까?"}, {"speaker": "player", "text": "사막인데 바위가 많고"}, {"speaker": "npc", "text": "길은?"}, {"speaker": "player", "text": "곧게 뻗은 넓은 길에 샛길이 두 개 있어"}]}
+{"id": "human-003", "answers": ["풀이 무성한 초원", "완만하게 휘는 길", "전투 두 번, 뒤로 갈수록 커짐"]}

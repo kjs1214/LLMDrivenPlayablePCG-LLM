@@ -1,0 +1,8 @@
+{
+  "dialogue": [
+    {"speaker": "npc", "text": "다음 구역은 어떤 곳일 것 같아?"},
+    {"speaker": "player", "text": "바위가 많은 숲인데 길이 구불구불하고 갈림길이 두 개 있어"},
+    {"speaker": "npc", "text": "가는 길에는 뭐가 기다리고 있을까?"},
+    {"speaker": "player", "text": "전투가 두 번 있고 끝으로 갈수록 커져. 위험한 곳도 한 군데 있어"}
+  ]
+}
